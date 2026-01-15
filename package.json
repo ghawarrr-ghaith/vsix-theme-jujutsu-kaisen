@@ -2,7 +2,7 @@
     "name": "jujutsu-kaisen-theme",
     "displayName": "Jujutsu Kaisen Theme",
     "description": "VS Code themes inspired by Jujutsu Kaisen characters.",
-    "version": "0.0.2",
+    "version": "1.0.0",
     "publisher": "verzi",
     "engines": {
         "vscode": "^1.60.0"
