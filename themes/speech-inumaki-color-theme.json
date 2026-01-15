@@ -1,0 +1,53 @@
+{
+	"name": "JJK: Speech (Inumaki)",
+	"type": "dark",
+	"colors": {
+		"editor.background": "#272452",
+		"editor.foreground": "#E1ECF0",
+		"activityBar.background": "#1D1A3E",
+		"activityBar.foreground": "#C581DD",
+		"sideBar.background": "#221F48",
+		"sideBar.foreground": "#D4CDC2",
+		"statusBar.background": "#C581DD",
+		"statusBar.foreground": "#E6E6E6",
+		"titleBar.activeBackground": "#1D1A3E",
+		"editorCursor.foreground": "#C581DD",
+		"editorLineNumber.foreground": "#504070",
+		"editorLineNumber.activeForeground": "#C581DD",
+		"editor.selectionBackground": "#C581DD40",
+		"list.activeSelectionBackground": "#353265",
+		"list.activeSelectionForeground": "#E1ECF0",
+		"focusBorder": "#C581DD"
+	},
+	"tokenColors": [
+		{
+			"name": "Comment",
+			"scope": "comment",
+			"settings": {
+				"foreground": "#605080"
+			}
+		},
+		{
+			"name": "Keyword",
+			"scope": "keyword",
+			"settings": {
+				"foreground": "#C581DD",
+				"fontStyle": "bold"
+			}
+		},
+		{
+			"name": "String",
+			"scope": "string",
+			"settings": {
+				"foreground": "#F6E2D8"
+			}
+		},
+		{
+			"name": "Function",
+			"scope": "entity.name.function",
+			"settings": {
+				"foreground": "#E6E6E6"
+			}
+		}
+	]
+}

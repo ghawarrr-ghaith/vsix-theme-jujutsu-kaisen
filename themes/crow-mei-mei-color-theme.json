@@ -1,0 +1,53 @@
+{
+	"name": "JJK: Crow (Mei Mei)",
+	"type": "dark",
+	"colors": {
+		"editor.background": "#1C0920",
+		"editor.foreground": "#C0C0C0",
+		"activityBar.background": "#1C0920",
+		"activityBar.foreground": "#A33755",
+		"sideBar.background": "#150718",
+		"sideBar.foreground": "#A33755",
+		"statusBar.background": "#A33755",
+		"statusBar.foreground": "#1C0920",
+		"titleBar.activeBackground": "#1C0920",
+		"editorCursor.foreground": "#A33755",
+		"editorLineNumber.foreground": "#605070",
+		"editorLineNumber.activeForeground": "#A33755",
+		"editor.selectionBackground": "#96C1C540",
+		"list.activeSelectionBackground": "#A33755",
+		"list.activeSelectionForeground": "#1C0920",
+		"focusBorder": "#96C1C5"
+	},
+	"tokenColors": [
+		{
+			"name": "Comment",
+			"scope": "comment",
+			"settings": {
+				"foreground": "#605070"
+			}
+		},
+		{
+			"name": "Keyword",
+			"scope": "keyword",
+			"settings": {
+				"foreground": "#A33755",
+				"fontStyle": "bold"
+			}
+		},
+		{
+			"name": "String",
+			"scope": "string",
+			"settings": {
+				"foreground": "#96C1C5"
+			}
+		},
+		{
+			"name": "Function",
+			"scope": "entity.name.function",
+			"settings": {
+				"foreground": "#E6E6E6"
+			}
+		}
+	]
+}

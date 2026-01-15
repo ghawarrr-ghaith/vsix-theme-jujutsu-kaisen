@@ -1,0 +1,53 @@
+{
+	"name": "JJK: Straw Doll (Nobara)",
+	"type": "dark",
+	"colors": {
+		"editor.background": "#2A1F1A",
+		"editor.foreground": "#F0E7E5",
+		"activityBar.background": "#1F1510",
+		"activityBar.foreground": "#B69A6E",
+		"sideBar.background": "#241A15",
+		"sideBar.foreground": "#CD915C",
+		"statusBar.background": "#956959",
+		"statusBar.foreground": "#E6E6E6",
+		"titleBar.activeBackground": "#1F1510",
+		"editorCursor.foreground": "#CD915C",
+		"editorLineNumber.foreground": "#504030",
+		"editorLineNumber.activeForeground": "#CD915C",
+		"editor.selectionBackground": "#CD915C30",
+		"list.activeSelectionBackground": "#3E2E25",
+		"list.activeSelectionForeground": "#F3DFE2",
+		"focusBorder": "#CD915C"
+	},
+	"tokenColors": [
+		{
+			"name": "Comment",
+			"scope": "comment",
+			"settings": {
+				"foreground": "#605040"
+			}
+		},
+		{
+			"name": "Keyword",
+			"scope": "keyword",
+			"settings": {
+				"foreground": "#CD915C",
+				"fontStyle": "bold"
+			}
+		},
+		{
+			"name": "String",
+			"scope": "string",
+			"settings": {
+				"foreground": "#B69A6E"
+			}
+		},
+		{
+			"name": "Function",
+			"scope": "entity.name.function",
+			"settings": {
+				"foreground": "#F3DFE2"
+			}
+		}
+	]
+}

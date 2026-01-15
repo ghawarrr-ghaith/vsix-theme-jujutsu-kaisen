@@ -1,0 +1,53 @@
+{
+	"name": "JJK: Pure (Yuta)",
+	"type": "dark",
+	"colors": {
+		"editor.background": "#121212",
+		"editor.foreground": "#C0C0C0",
+		"activityBar.background": "#1E1E1E",
+		"activityBar.foreground": "#A9964F",
+		"sideBar.background": "#181818",
+		"sideBar.foreground": "#A9964F",
+		"statusBar.background": "#A9964F",
+		"statusBar.foreground": "#121212",
+		"titleBar.activeBackground": "#121212",
+		"editorCursor.foreground": "#A9964F",
+		"editorLineNumber.foreground": "#606060",
+		"editorLineNumber.activeForeground": "#A9964F",
+		"editor.selectionBackground": "#A9964F30",
+		"list.activeSelectionBackground": "#293134",
+		"list.activeSelectionForeground": "#A9964F",
+		"focusBorder": "#A9964F"
+	},
+	"tokenColors": [
+		{
+			"name": "Comment",
+			"scope": "comment",
+			"settings": {
+				"foreground": "#606060"
+			}
+		},
+		{
+			"name": "Keyword",
+			"scope": "keyword",
+			"settings": {
+				"foreground": "#C8A092",
+				"fontStyle": "bold"
+			}
+		},
+		{
+			"name": "String",
+			"scope": "string",
+			"settings": {
+				"foreground": "#C8A092"
+			}
+		},
+		{
+			"name": "Function",
+			"scope": "entity.name.function",
+			"settings": {
+				"foreground": "#A9964F"
+			}
+		}
+	]
+}

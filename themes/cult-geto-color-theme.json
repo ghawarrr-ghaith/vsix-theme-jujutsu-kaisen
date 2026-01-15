@@ -1,0 +1,53 @@
+{
+	"name": "JJK: Cult (Geto)",
+	"type": "dark",
+	"colors": {
+		"editor.background": "#222D55",
+		"editor.foreground": "#F0D9C9",
+		"activityBar.background": "#1A2342",
+		"activityBar.foreground": "#D7A03E",
+		"sideBar.background": "#1E284B",
+		"sideBar.foreground": "#F0D9C9",
+		"statusBar.background": "#416239",
+		"statusBar.foreground": "#E6E6E6",
+		"titleBar.activeBackground": "#1A2342",
+		"editorCursor.foreground": "#D7A03E",
+		"editorLineNumber.foreground": "#506080",
+		"editorLineNumber.activeForeground": "#D7A03E",
+		"editor.selectionBackground": "#D7A03E30",
+		"list.activeSelectionBackground": "#2E3B68",
+		"list.activeSelectionForeground": "#D7A03E",
+		"focusBorder": "#D7A03E"
+	},
+	"tokenColors": [
+		{
+			"name": "Comment",
+			"scope": "comment",
+			"settings": {
+				"foreground": "#506070"
+			}
+		},
+		{
+			"name": "Keyword",
+			"scope": "keyword",
+			"settings": {
+				"foreground": "#D7A03E",
+				"fontStyle": "bold"
+			}
+		},
+		{
+			"name": "String",
+			"scope": "string",
+			"settings": {
+				"foreground": "#416239"
+			}
+		},
+		{
+			"name": "Function",
+			"scope": "entity.name.function",
+			"settings": {
+				"foreground": "#E6E6E6"
+			}
+		}
+	]
+}

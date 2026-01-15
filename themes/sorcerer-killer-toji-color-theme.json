@@ -1,0 +1,53 @@
+{
+	"name": "JJK: Sorcerer Killer (Toji)",
+	"type": "dark",
+	"colors": {
+		"editor.background": "#2F3547",
+		"editor.foreground": "#EED0BB",
+		"activityBar.background": "#373A3F",
+		"activityBar.foreground": "#BABABA",
+		"sideBar.background": "#373A3F",
+		"sideBar.foreground": "#7F5977",
+		"statusBar.background": "#7F5977",
+		"statusBar.foreground": "#E6E6E6",
+		"titleBar.activeBackground": "#2F3547",
+		"editorCursor.foreground": "#7F5977",
+		"editorLineNumber.foreground": "#505050",
+		"editorLineNumber.activeForeground": "#EED0BB",
+		"editor.selectionBackground": "#7F597740",
+		"list.activeSelectionBackground": "#454B5D",
+		"list.activeSelectionForeground": "#EED0BB",
+		"focusBorder": "#7F5977"
+	},
+	"tokenColors": [
+		{
+			"name": "Comment",
+			"scope": "comment",
+			"settings": {
+				"foreground": "#606070"
+			}
+		},
+		{
+			"name": "Keyword",
+			"scope": "keyword",
+			"settings": {
+				"foreground": "#BABABA",
+				"fontStyle": "bold"
+			}
+		},
+		{
+			"name": "String",
+			"scope": "string",
+			"settings": {
+				"foreground": "#EED0BB"
+			}
+		},
+		{
+			"name": "Function",
+			"scope": "entity.name.function",
+			"settings": {
+				"foreground": "#7F5977"
+			}
+		}
+	]
+}

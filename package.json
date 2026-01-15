@@ -1,0 +1,96 @@
+{
+    "name": "jujutsu-kaisen-theme",
+    "displayName": "Jujutsu Kaisen Theme",
+    "description": "VS Code themes inspired by Jujutsu Kaisen characters.",
+    "version": "0.0.2",
+    "publisher": "verzi",
+    "engines": {
+        "vscode": "^1.60.0"
+    },
+    "categories": [
+        "Themes"
+    ],
+    "contributes": {
+        "themes": [
+            {
+                "label": "JJK: Sorcerer (Gojo)",
+                "uiTheme": "vs-dark",
+                "path": "./themes/sorcerer-gojo-color-theme.json"
+            },
+            {
+                "label": "JJK: Curse (Sukuna)",
+                "uiTheme": "vs-dark",
+                "path": "./themes/curse-sukuna-color-theme.json"
+            },
+            {
+                "label": "JJK: Vessel (Itadori)",
+                "uiTheme": "vs-dark",
+                "path": "./themes/vessel-itadori-color-theme.json"
+            },
+            {
+                "label": "JJK: Shadow (Fushiguro)",
+                "uiTheme": "vs-dark",
+                "path": "./themes/shadow-fushiguro-color-theme.json"
+            },
+            {
+                "label": "JJK: Straw Doll (Nobara)",
+                "uiTheme": "vs-dark",
+                "path": "./themes/straw-doll-nobara-color-theme.json"
+            },
+            {
+                "label": "JJK: Ratio (Nanami)",
+                "uiTheme": "vs",
+                "path": "./themes/ratio-nanami-color-theme.json"
+            },
+            {
+                "label": "JJK: Cult (Geto)",
+                "uiTheme": "vs-dark",
+                "path": "./themes/cult-geto-color-theme.json"
+            },
+            {
+                "label": "JJK: Heavenly (Maki)",
+                "uiTheme": "vs-dark",
+                "path": "./themes/heavenly-maki-color-theme.json"
+            },
+            {
+                "label": "JJK: Pure (Yuta)",
+                "uiTheme": "vs",
+                "path": "./themes/pure-yuta-color-theme.json"
+            },
+            {
+                "label": "JJK: Sorcerer Killer (Toji)",
+                "uiTheme": "vs-dark",
+                "path": "./themes/sorcerer-killer-toji-color-theme.json"
+            },
+            {
+                "label": "JJK: Patchwork (Mahito)",
+                "uiTheme": "vs",
+                "path": "./themes/patchwork-mahito-color-theme.json"
+            },
+            {
+                "label": "JJK: Volcano (Jogo)",
+                "uiTheme": "vs-dark",
+                "path": "./themes/volcano-jogo-color-theme.json"
+            },
+            {
+                "label": "JJK: Blood (Choso)",
+                "uiTheme": "vs-dark",
+                "path": "./themes/blood-choso-color-theme.json"
+            },
+            {
+                "label": "JJK: Speech (Inumaki)",
+                "uiTheme": "vs-dark",
+                "path": "./themes/speech-inumaki-color-theme.json"
+            },
+            {
+                "label": "JJK: Crow (Mei Mei)",
+                "uiTheme": "vs",
+                "path": "./themes/crow-mei-mei-color-theme.json"
+            }
+        ]
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/verzi/jujutsu-kaisen-theme"
+    }
+}

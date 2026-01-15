@@ -1,0 +1,61 @@
+{
+	"name": "JJK: Curse (Sukuna)",
+	"type": "dark",
+	"colors": {
+		"editor.background": "#100505",
+		"editor.foreground": "#D0C0C0",
+		"activityBar.background": "#000000",
+		"activityBar.foreground": "#FF0000",
+		"sideBar.background": "#0A0000",
+		"sideBar.foreground": "#A08080",
+		"statusBar.background": "#800000",
+		"statusBar.foreground": "#E6E6E6",
+		"statusBar.debuggingBackground": "#FF0000",
+		"titleBar.activeBackground": "#050000",
+		"editorCursor.foreground": "#FF0000",
+		"editorLineNumber.foreground": "#503030",
+		"editorLineNumber.activeForeground": "#FF0000",
+		"editor.selectionBackground": "#FF000030",
+		"list.activeSelectionBackground": "#400000",
+		"list.activeSelectionForeground": "#E6E6E6",
+		"focusBorder": "#FF0000"
+	},
+	"tokenColors": [
+		{
+			"name": "Comment",
+			"scope": "comment",
+			"settings": {
+				"foreground": "#604040"
+			}
+		},
+		{
+			"name": "Keyword",
+			"scope": "keyword",
+			"settings": {
+				"foreground": "#FF0000",
+				"fontStyle": "bold"
+			}
+		},
+		{
+			"name": "String",
+			"scope": "string",
+			"settings": {
+				"foreground": "#E0B0A0"
+			}
+		},
+		{
+			"name": "Function",
+			"scope": "entity.name.function",
+			"settings": {
+				"foreground": "#F8F8F0"
+			}
+		},
+		{
+			"name": "Variable",
+			"scope": "variable",
+			"settings": {
+				"foreground": "#D0C0C0"
+			}
+		}
+	]
+}

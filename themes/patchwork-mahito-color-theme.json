@@ -1,0 +1,53 @@
+{
+	"name": "JJK: Patchwork (Mahito)",
+	"type": "dark",
+	"colors": {
+		"editor.background": "#1E2530",
+		"editor.foreground": "#C0C0C0",
+		"activityBar.background": "#25345A",
+		"activityBar.foreground": "#7890B0",
+		"sideBar.background": "#222B3A",
+		"sideBar.foreground": "#7890B0",
+		"statusBar.background": "#25345A",
+		"statusBar.foreground": "#DCD3C9",
+		"titleBar.activeBackground": "#1E2530",
+		"editorCursor.foreground": "#7890B0",
+		"editorLineNumber.foreground": "#506070",
+		"editorLineNumber.activeForeground": "#7890B0",
+		"editor.selectionBackground": "#25345A50",
+		"list.activeSelectionBackground": "#25345A",
+		"list.activeSelectionForeground": "#7890B0",
+		"focusBorder": "#25345A"
+	},
+	"tokenColors": [
+		{
+			"name": "Comment",
+			"scope": "comment",
+			"settings": {
+				"foreground": "#506070"
+			}
+		},
+		{
+			"name": "Keyword",
+			"scope": "keyword",
+			"settings": {
+				"foreground": "#7890B0",
+				"fontStyle": "bold"
+			}
+		},
+		{
+			"name": "String",
+			"scope": "string",
+			"settings": {
+				"foreground": "#80A0C0"
+			}
+		},
+		{
+			"name": "Function",
+			"scope": "entity.name.function",
+			"settings": {
+				"foreground": "#DCD3C9"
+			}
+		}
+	]
+}

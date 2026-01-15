@@ -1,0 +1,53 @@
+{
+	"name": "JJK: Blood (Choso)",
+	"type": "dark",
+	"colors": {
+		"editor.background": "#1A1010",
+		"editor.foreground": "#E0D0D0",
+		"activityBar.background": "#100505",
+		"activityBar.foreground": "#800020",
+		"sideBar.background": "#140A0A",
+		"sideBar.foreground": "#603060",
+		"statusBar.background": "#603060",
+		"statusBar.foreground": "#E6E6E6",
+		"titleBar.activeBackground": "#100505",
+		"editorCursor.foreground": "#800020",
+		"editorLineNumber.foreground": "#403030",
+		"editorLineNumber.activeForeground": "#800020",
+		"editor.selectionBackground": "#80002040",
+		"list.activeSelectionBackground": "#2A1A1A",
+		"list.activeSelectionForeground": "#E0D0D0",
+		"focusBorder": "#800020"
+	},
+	"tokenColors": [
+		{
+			"name": "Comment",
+			"scope": "comment",
+			"settings": {
+				"foreground": "#504040"
+			}
+		},
+		{
+			"name": "Keyword",
+			"scope": "keyword",
+			"settings": {
+				"foreground": "#603060",
+				"fontStyle": "bold"
+			}
+		},
+		{
+			"name": "String",
+			"scope": "string",
+			"settings": {
+				"foreground": "#800020"
+			}
+		},
+		{
+			"name": "Function",
+			"scope": "entity.name.function",
+			"settings": {
+				"foreground": "#E0D0D0"
+			}
+		}
+	]
+}

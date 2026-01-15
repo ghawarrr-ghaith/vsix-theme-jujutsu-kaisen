@@ -1,0 +1,53 @@
+{
+	"name": "JJK: Ratio (Nanami)",
+	"type": "dark",
+	"colors": {
+		"editor.background": "#1E1B18",
+		"editor.foreground": "#C0C0C0",
+		"activityBar.background": "#24321A",
+		"activityBar.foreground": "#D7A03E",
+		"sideBar.background": "#2B2520",
+		"sideBar.foreground": "#D7A03E",
+		"statusBar.background": "#9CA486",
+		"statusBar.foreground": "#1E1B18",
+		"titleBar.activeBackground": "#1E1B18",
+		"editorCursor.foreground": "#30669B",
+		"editorLineNumber.foreground": "#6D745E",
+		"editorLineNumber.activeForeground": "#D7A03E",
+		"editor.selectionBackground": "#30669B40",
+		"list.activeSelectionBackground": "#24321A",
+		"list.activeSelectionForeground": "#D7A03E",
+		"focusBorder": "#30669B"
+	},
+	"tokenColors": [
+		{
+			"name": "Comment",
+			"scope": "comment",
+			"settings": {
+				"foreground": "#6D745E"
+			}
+		},
+		{
+			"name": "Keyword",
+			"scope": "keyword",
+			"settings": {
+				"foreground": "#789AC0",
+				"fontStyle": "bold"
+			}
+		},
+		{
+			"name": "String",
+			"scope": "string",
+			"settings": {
+				"foreground": "#D7A03E"
+			}
+		},
+		{
+			"name": "Function",
+			"scope": "entity.name.function",
+			"settings": {
+				"foreground": "#A4B580"
+			}
+		}
+	]
+}

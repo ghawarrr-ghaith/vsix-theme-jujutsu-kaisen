@@ -1,0 +1,54 @@
+{
+	"name": "JJK: Vessel (Itadori)",
+	"type": "dark",
+	"colors": {
+		"editor.background": "#282D3F",
+		"editor.foreground": "#F3CAAC",
+		"activityBar.background": "#1A1D29",
+		"activityBar.foreground": "#C7383C",
+		"sideBar.background": "#202432",
+		"sideBar.foreground": "#DD969A",
+		"statusBar.background": "#C7383C",
+		"statusBar.foreground": "#E6E6E6",
+		"statusBar.debuggingBackground": "#DD969A",
+		"titleBar.activeBackground": "#1A1D29",
+		"editorCursor.foreground": "#C7383C",
+		"editorLineNumber.foreground": "#505A70",
+		"editorLineNumber.activeForeground": "#F3CAAC",
+		"editor.selectionBackground": "#C7383C40",
+		"list.activeSelectionBackground": "#3A4055",
+		"list.activeSelectionForeground": "#F3CAAC",
+		"focusBorder": "#C7383C"
+	},
+	"tokenColors": [
+		{
+			"name": "Comment",
+			"scope": "comment",
+			"settings": {
+				"foreground": "#606A80"
+			}
+		},
+		{
+			"name": "Keyword",
+			"scope": "keyword",
+			"settings": {
+				"foreground": "#DD969A",
+				"fontStyle": "bold"
+			}
+		},
+		{
+			"name": "String",
+			"scope": "string",
+			"settings": {
+				"foreground": "#F3CAAC"
+			}
+		},
+		{
+			"name": "Function",
+			"scope": "entity.name.function",
+			"settings": {
+				"foreground": "#E6E6E6"
+			}
+		}
+	]
+}

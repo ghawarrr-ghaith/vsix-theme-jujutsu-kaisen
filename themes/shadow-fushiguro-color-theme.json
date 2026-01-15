@@ -1,0 +1,53 @@
+{
+	"name": "JJK: Shadow (Fushiguro)",
+	"type": "dark",
+	"colors": {
+		"editor.background": "#141D2C",
+		"editor.foreground": "#C8C8C8",
+		"activityBar.background": "#0F1621",
+		"activityBar.foreground": "#3A4C6E",
+		"sideBar.background": "#121A26",
+		"sideBar.foreground": "#3A4C6E",
+		"statusBar.background": "#26334D",
+		"statusBar.foreground": "#E6E6E6",
+		"titleBar.activeBackground": "#0F1621",
+		"editorCursor.foreground": "#C8AB1A",
+		"editorLineNumber.foreground": "#304050",
+		"editorLineNumber.activeForeground": "#C8AB1A",
+		"editor.selectionBackground": "#3A4C6E50",
+		"list.activeSelectionBackground": "#1E2B3E",
+		"list.activeSelectionForeground": "#E6E6E6",
+		"focusBorder": "#26334D"
+	},
+	"tokenColors": [
+		{
+			"name": "Comment",
+			"scope": "comment",
+			"settings": {
+				"foreground": "#405060"
+			}
+		},
+		{
+			"name": "Keyword",
+			"scope": "keyword",
+			"settings": {
+				"foreground": "#3A4C6E",
+				"fontStyle": "bold"
+			}
+		},
+		{
+			"name": "String",
+			"scope": "string",
+			"settings": {
+				"foreground": "#FBD9B9"
+			}
+		},
+		{
+			"name": "Function",
+			"scope": "entity.name.function",
+			"settings": {
+				"foreground": "#C8AB1A"
+			}
+		}
+	]
+}

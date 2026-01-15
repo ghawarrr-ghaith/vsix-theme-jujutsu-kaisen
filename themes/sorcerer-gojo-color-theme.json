@@ -1,0 +1,63 @@
+{
+	"name": "JJK: Sorcerer (Gojo)",
+	"type": "dark",
+	"colors": {
+		"editor.background": "#0E1A2B",
+		"editor.foreground": "#E0E0FF",
+		"activityBar.background": "#080F1A",
+		"activityBar.foreground": "#7DF9FF",
+		"sideBar.background": "#0B1422",
+		"sideBar.foreground": "#A0A0C0",
+		"statusBar.background": "#27254C",
+		"statusBar.foreground": "#E6E6E6",
+		"statusBar.debuggingBackground": "#8B00FF",
+		"titleBar.activeBackground": "#080F1A",
+		"editorCursor.foreground": "#7DF9FF",
+		"editorLineNumber.foreground": "#405070",
+		"editorLineNumber.activeForeground": "#7DF9FF",
+		"editor.selectionBackground": "#8B00FF40",
+		"list.activeSelectionBackground": "#27254C",
+		"list.activeSelectionForeground": "#E6E6E6",
+		"focusBorder": "#7DF9FF"
+	},
+	"tokenColors": [
+		{
+			"name": "Comment",
+			"scope": "comment",
+			"settings": {
+				"foreground": "#506080",
+				"fontStyle": "italic"
+			}
+		},
+		{
+			"name": "Keyword",
+			"scope": "keyword",
+			"settings": {
+				"foreground": "#8B00FF",
+				"fontStyle": "bold"
+			}
+		},
+		{
+			"name": "String",
+			"scope": "string",
+			"settings": {
+				"foreground": "#7DF9FF"
+			}
+		},
+		{
+			"name": "Function",
+			"scope": "entity.name.function",
+			"settings": {
+				"foreground": "#E6E6E6",
+				"fontStyle": "bold"
+			}
+		},
+		{
+			"name": "Variable",
+			"scope": "variable",
+			"settings": {
+				"foreground": "#C0C0E0"
+			}
+		}
+	]
+}

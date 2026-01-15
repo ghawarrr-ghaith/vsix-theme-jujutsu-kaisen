@@ -1,0 +1,53 @@
+{
+	"name": "JJK: Volcano (Jogo)",
+	"type": "dark",
+	"colors": {
+		"editor.background": "#2E2D35",
+		"editor.foreground": "#F2F1D8",
+		"activityBar.background": "#503320",
+		"activityBar.foreground": "#C0C250",
+		"sideBar.background": "#25242C",
+		"sideBar.foreground": "#C3CCCF",
+		"statusBar.background": "#936743",
+		"statusBar.foreground": "#E6E6E6",
+		"titleBar.activeBackground": "#503320",
+		"editorCursor.foreground": "#C0C250",
+		"editorLineNumber.foreground": "#605040",
+		"editorLineNumber.activeForeground": "#C0C250",
+		"editor.selectionBackground": "#C0C25030",
+		"list.activeSelectionBackground": "#403E4A",
+		"list.activeSelectionForeground": "#F2F1D8",
+		"focusBorder": "#C0C250"
+	},
+	"tokenColors": [
+		{
+			"name": "Comment",
+			"scope": "comment",
+			"settings": {
+				"foreground": "#706050"
+			}
+		},
+		{
+			"name": "Keyword",
+			"scope": "keyword",
+			"settings": {
+				"foreground": "#C0C250",
+				"fontStyle": "bold"
+			}
+		},
+		{
+			"name": "String",
+			"scope": "string",
+			"settings": {
+				"foreground": "#936743"
+			}
+		},
+		{
+			"name": "Function",
+			"scope": "entity.name.function",
+			"settings": {
+				"foreground": "#E6E6E6"
+			}
+		}
+	]
+}

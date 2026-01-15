@@ -1,0 +1,53 @@
+{
+	"name": "JJK: Heavenly (Maki)",
+	"type": "dark",
+	"colors": {
+		"editor.background": "#273333",
+		"editor.foreground": "#CDC1B5",
+		"activityBar.background": "#1F2929",
+		"activityBar.foreground": "#93824A",
+		"sideBar.background": "#232D2D",
+		"sideBar.foreground": "#563E55",
+		"statusBar.background": "#563E55",
+		"statusBar.foreground": "#E6E6E6",
+		"titleBar.activeBackground": "#1F2929",
+		"editorCursor.foreground": "#563E55",
+		"editorLineNumber.foreground": "#405050",
+		"editorLineNumber.activeForeground": "#563E55",
+		"editor.selectionBackground": "#563E5540",
+		"list.activeSelectionBackground": "#354444",
+		"list.activeSelectionForeground": "#CDC1B5",
+		"focusBorder": "#563E55"
+	},
+	"tokenColors": [
+		{
+			"name": "Comment",
+			"scope": "comment",
+			"settings": {
+				"foreground": "#607070"
+			}
+		},
+		{
+			"name": "Keyword",
+			"scope": "keyword",
+			"settings": {
+				"foreground": "#93824A",
+				"fontStyle": "bold"
+			}
+		},
+		{
+			"name": "String",
+			"scope": "string",
+			"settings": {
+				"foreground": "#563E55"
+			}
+		},
+		{
+			"name": "Function",
+			"scope": "entity.name.function",
+			"settings": {
+				"foreground": "#E6E6E6"
+			}
+		}
+	]
+}
